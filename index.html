@@ -833,6 +833,8 @@
     </style>
 </head>
 <body>
+    <div id="sky-drop-layer" aria-hidden="true"></div>
+    <button id="sky-toggle-btn" type="button" title="切換籃球與小金盃飄落動畫">🏀🏆 飄落特效：開</button>
     <div class="app-window">
         <aside class="sidebar">
             <div class="brand">
@@ -865,7 +867,7 @@
             <header class="topbar">
                 <div class="topbar-title">
                     <h1>Analytics · NBA 2026-27 分隊獎金與數據分析</h1>
-                    <p>統計期間：2026-10-21（開季）至 2026-12-12 ｜ 最後更新：2026-12-12 12:37:00</p>
+                    <p>統計期間：2026-10-21（開季）至 2026-12-12 ｜ 最後更新：2026-12-12 12:40:25</p>
                 </div>
                 <div class="topbar-actions">
                     <div class="search-box">
@@ -882,8 +884,8 @@
                         <div class="kpi-icon blue">💲</div>
                         <div class="kpi-body">
                             <div class="kpi-label">目前賞金領先王 (Top Leader)</div>
-                            <div class="kpi-val">MATT <span style="color:#2563eb;font-weight:800">(+$1,323)</span></div>
-                            <div style="font-size:0.75rem;color:var(--text-sub);font-weight:600;margin-bottom:2px">季賽 +$950 ｜ Cup +$373</div>
+                            <div class="kpi-val">MATT <span style="color:#2563eb;font-weight:800">(+$1,473)</span></div>
+                            <div style="font-size:0.75rem;color:var(--text-sub);font-weight:600;margin-bottom:2px">季賽 +$950 ｜ Cup +$523</div>
                             <div class="kpi-trend">↑ 62勝 56敗 · 淨勝 +190 分</div>
                         </div>
                         <div class="kpi-dots">⋮</div>
@@ -1041,9 +1043,16 @@
                             
             <div class="np-item">
                 <div class="np-name">MATT</div>
-                <div class="np-total pos-txt">+$1,323</div>
+                <div class="np-total pos-txt">+$1,473</div>
                 <div class="np-sub">季賽 +$950</div>
-                <div class="np-sub">Cup +$373</div>
+                <div class="np-sub">Cup +$523</div>
+            </div>
+            
+            <div class="np-item">
+                <div class="np-name">CHRIS</div>
+                <div class="np-total pos-txt">+$913</div>
+                <div class="np-sub">季賽 +$695</div>
+                <div class="np-sub">Cup +$218</div>
             </div>
             
             <div class="np-item">
@@ -1054,31 +1063,24 @@
             </div>
             
             <div class="np-item">
-                <div class="np-name">CHRIS</div>
-                <div class="np-total pos-txt">+$763</div>
-                <div class="np-sub">季賽 +$695</div>
-                <div class="np-sub">Cup +$68</div>
-            </div>
-            
-            <div class="np-item">
                 <div class="np-name">DUNCAN</div>
-                <div class="np-total neg-txt">$-552</div>
+                <div class="np-total neg-txt">$-652</div>
                 <div class="np-sub">季賽 $-560</div>
-                <div class="np-sub">Cup +$8</div>
+                <div class="np-sub">Cup $-92</div>
             </div>
             
             <div class="np-item">
                 <div class="np-name">ERIC</div>
-                <div class="np-total neg-txt">$-897</div>
+                <div class="np-total neg-txt">$-997</div>
                 <div class="np-sub">季賽 $-770</div>
-                <div class="np-sub">Cup $-127</div>
+                <div class="np-sub">Cup $-227</div>
             </div>
             
             <div class="np-item">
                 <div class="np-name">FISHER</div>
-                <div class="np-total neg-txt">$-1,542</div>
+                <div class="np-total neg-txt">$-1,642</div>
                 <div class="np-sub">季賽 $-1,220</div>
-                <div class="np-sub">Cup $-322</div>
+                <div class="np-sub">Cup $-422</div>
             </div>
             
                         </div>
@@ -1303,53 +1305,53 @@
                     規則：原 NBA Cup 5 位玩家每人出 <b>NT$ 100</b> 做彩金（共 <b>NT$ 500</b>），旗下隊伍奪得 NBA Cup 總冠軍者平分總彩金！
                 </div>
             </div>
-            <span class="date-pill" style="background:#fef3c7;border-color:#fde68a;color:#92400e">⏳ 待冠軍出爐（總彩池 NT$ 500）</span>
+            <span class="date-pill" style="background:#dcfce7;border-color:#86efac;color:#166534">🏆 冠軍出爐：塞爾提克 ｜ CHRIS、MATT 平分 NT$ 500</span>
         </div>
         <div class="champ-players-grid">
             
-            <div class="champ-player-item" style="">
+            <div class="champ-player-item" style="border-color:#22c55e;background:#f0fdf4;">
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
                     <span class="p-avatar" style="background:#06b6d4;width:26px;height:26px;font-size:0.76rem">M</span>
                     <strong style="font-size:0.9rem">MATT</strong>
                 </div>
                 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px"><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" alt="馬刺">馬刺</span><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" alt="塞爾提克">塞爾提克</span></div>
-                <div style="font-weight:700;font-size:0.84rem;color:#b45309">💵 已出資 NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">等待冠軍隊出爐</div>
+                <div class="pos-txt" style="font-weight:800;font-size:0.86rem">👑 猜中冠軍 +NT$ 150</div><div class="muted-txt" style="font-size:0.72rem">分得 $250 - 本金 $100</div>
             </div>
             
-            <div class="champ-player-item" style="">
+            <div class="champ-player-item" style="border-color:#22c55e;background:#f0fdf4;">
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
                     <span class="p-avatar" style="background:#f59e0b;width:26px;height:26px;font-size:0.76rem">C</span>
                     <strong style="font-size:0.9rem">CHRIS</strong>
                 </div>
                 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px"><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" alt="火箭">火箭</span><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/bos.png" alt="塞爾提克">塞爾提克</span></div>
-                <div style="font-weight:700;font-size:0.84rem;color:#b45309">💵 已出資 NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">等待冠軍隊出爐</div>
+                <div class="pos-txt" style="font-weight:800;font-size:0.86rem">👑 猜中冠軍 +NT$ 150</div><div class="muted-txt" style="font-size:0.72rem">分得 $250 - 本金 $100</div>
             </div>
             
-            <div class="champ-player-item" style="">
+            <div class="champ-player-item" style="border-color:#fecaca;background:#fff5f5;">
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
                     <span class="p-avatar" style="background:#2563eb;width:26px;height:26px;font-size:0.76rem">D</span>
                     <strong style="font-size:0.9rem">DUNCAN</strong>
                 </div>
                 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px"><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" alt="馬刺">馬刺</span><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/det.png" alt="活塞">活塞</span></div>
-                <div style="font-weight:700;font-size:0.84rem;color:#b45309">💵 已出資 NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">等待冠軍隊出爐</div>
+                <div class="neg-txt" style="font-weight:800;font-size:0.86rem">❌ 未中 -NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">本金歸入彩池</div>
             </div>
             
-            <div class="champ-player-item" style="">
+            <div class="champ-player-item" style="border-color:#fecaca;background:#fff5f5;">
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
                     <span class="p-avatar" style="background:#8b5cf6;width:26px;height:26px;font-size:0.76rem">E</span>
                     <strong style="font-size:0.9rem">ERIC</strong>
                 </div>
                 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px"><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/hou.png" alt="火箭">火箭</span><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/sa.png" alt="馬刺">馬刺</span></div>
-                <div style="font-weight:700;font-size:0.84rem;color:#b45309">💵 已出資 NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">等待冠軍隊出爐</div>
+                <div class="neg-txt" style="font-weight:800;font-size:0.86rem">❌ 未中 -NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">本金歸入彩池</div>
             </div>
             
-            <div class="champ-player-item" style="">
+            <div class="champ-player-item" style="border-color:#fecaca;background:#fff5f5;">
                 <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
                     <span class="p-avatar" style="background:#ec4899;width:26px;height:26px;font-size:0.76rem">F</span>
                     <strong style="font-size:0.9rem">FISHER</strong>
                 </div>
                 <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px"><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/phi.png" alt="76人">76人</span><span class="team-pill" style="padding:2px 7px;font-size:0.75rem"><img src="https://a.espncdn.com/i/teamlogos/nba/500/okc.png" alt="雷霆">雷霆</span></div>
-                <div style="font-weight:700;font-size:0.84rem;color:#b45309">💵 已出資 NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">等待冠軍隊出爐</div>
+                <div class="neg-txt" style="font-weight:800;font-size:0.86rem">❌ 未中 -NT$ 100</div><div class="muted-txt" style="font-size:0.72rem">本金歸入彩池</div>
             </div>
             
         </div>
@@ -1389,8 +1391,8 @@
                 <td>78.6%</td>
                 <td class="money-col pos-txt">+NT$ 855</td>
                 <td class="money-col neg-txt">NT$ -482</td>
-                <td class="money-col muted-txt" style="font-size:0.82rem">投入 $100<br><small>(待開獎)</small></td>
-                <td class="money-col pos-txt" style="font-size:1.15rem">+NT$ 373</td>
+                <td class="money-col pos-txt">+NT$ 150</td>
+                <td class="money-col pos-txt" style="font-size:1.15rem">+NT$ 523</td>
             </tr>
             
             <tr>
@@ -1409,8 +1411,8 @@
                 <td>72.7%</td>
                 <td class="money-col pos-txt">+NT$ 550</td>
                 <td class="money-col neg-txt">NT$ -482</td>
-                <td class="money-col muted-txt" style="font-size:0.82rem">投入 $100<br><small>(待開獎)</small></td>
-                <td class="money-col pos-txt" style="font-size:1.15rem">+NT$ 68</td>
+                <td class="money-col pos-txt">+NT$ 150</td>
+                <td class="money-col pos-txt" style="font-size:1.15rem">+NT$ 218</td>
             </tr>
             
             <tr>
@@ -1429,8 +1431,8 @@
                 <td>66.7%</td>
                 <td class="money-col pos-txt">+NT$ 490</td>
                 <td class="money-col neg-txt">NT$ -482</td>
-                <td class="money-col muted-txt" style="font-size:0.82rem">投入 $100<br><small>(待開獎)</small></td>
-                <td class="money-col pos-txt" style="font-size:1.15rem">+NT$ 8</td>
+                <td class="money-col neg-txt">NT$ -100</td>
+                <td class="money-col neg-txt" style="font-size:1.15rem">NT$ -92</td>
             </tr>
             
             <tr>
@@ -1449,8 +1451,8 @@
                 <td>63.6%</td>
                 <td class="money-col pos-txt">+NT$ 355</td>
                 <td class="money-col neg-txt">NT$ -482</td>
-                <td class="money-col muted-txt" style="font-size:0.82rem">投入 $100<br><small>(待開獎)</small></td>
-                <td class="money-col neg-txt" style="font-size:1.15rem">NT$ -127</td>
+                <td class="money-col neg-txt">NT$ -100</td>
+                <td class="money-col neg-txt" style="font-size:1.15rem">NT$ -227</td>
             </tr>
             
             <tr>
@@ -1469,8 +1471,8 @@
                 <td>55.6%</td>
                 <td class="money-col pos-txt">+NT$ 160</td>
                 <td class="money-col neg-txt">NT$ -482</td>
-                <td class="money-col muted-txt" style="font-size:0.82rem">投入 $100<br><small>(待開獎)</small></td>
-                <td class="money-col neg-txt" style="font-size:1.15rem">NT$ -322</td>
+                <td class="money-col neg-txt">NT$ -100</td>
+                <td class="money-col neg-txt" style="font-size:1.15rem">NT$ -422</td>
             </tr>
             
         <tr style="background:#f8fafc;border-top:2px solid #cbd5e1">
@@ -12692,11 +12694,11 @@
 
     <script>
         const chartDates = ["10-21", "10-22", "10-23", "10-24", "10-25", "10-26", "10-27", "10-28", "10-29", "10-30", "10-31", "11-01", "11-02", "11-03", "11-05", "11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-11", "12-12"];
-        const allDatasets = [{"code": "M", "label": "MATT (M)", "data": [-40, 275, 275, 115, 145, 145, 405, 445, 500, 455, 451, 751, 806, 686, 721, 721, 801, 676, 696, 551, 761, 701, 676, 684, 644, 929, 854, 829, 819, 869, 739, 614, 614, 709, 811, 852, 926, 1106, 1001, 1246, 1226, 1196, 1196, 1219, 1275, 1330, 1295, 1443, 1263, 1323], "regData": [-40, 275, 275, 115, 145, 145, 405, 445, 500, 455, 420, 720, 775, 655, 690, 690, 630, 505, 525, 380, 590, 530, 505, 450, 410, 695, 620, 595, 585, 635, 490, 365, 365, 460, 535, 610, 720, 900, 795, 1040, 1020, 990, 990, 990, 990, 1045, 1010, 1080, 900, 950], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31, 171, 171, 171, 171, 171, 171, 171, 234, 234, 234, 234, 234, 234, 234, 249, 249, 249, 249, 276, 242, 206, 206, 206, 206, 206, 206, 206, 229, 285, 285, 285, 363, 363, 373], "borderColor": "#06b6d4", "backgroundColor": "#06b6d420"}, {"code": "L", "label": "LEO (L)", "data": [0, -25, -25, 95, -50, -85, 60, 20, 245, 350, 295, 450, 580, 555, 645, 745, 680, 700, 725, 1125, 1125, 1290, 1095, 1060, 1010, 865, 780, 800, 605, 605, 605, 610, 620, 595, 690, 910, 710, 720, 730, 545, 495, 485, 485, 450, 520, 540, 680, 590, 905, 905], "regData": [0, -25, -25, 95, -50, -85, 60, 20, 245, 350, 295, 450, 580, 555, 645, 745, 680, 700, 725, 1125, 1125, 1290, 1095, 1060, 1010, 865, 780, 800, 605, 605, 605, 610, 620, 595, 690, 910, 710, 720, 730, 545, 495, 485, 485, 450, 520, 540, 680, 590, 905, 905], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "borderColor": "#10b981", "backgroundColor": "#10b98120"}, {"code": "C", "label": "CHRIS (C)", "data": [-20, 40, 40, 140, 220, 170, -40, 25, 165, 165, 226, 276, 246, 506, 161, 161, 336, 251, 196, 246, 246, 156, 101, 239, 194, 74, -61, -106, 109, 169, 139, 254, 274, 399, 441, 477, 636, 516, 651, 621, 626, 666, 586, 609, 595, 610, 505, 583, 753, 763], "regData": [-20, 40, 40, 140, 220, 170, -40, 25, 165, 165, 220, 270, 240, 500, 155, 155, 265, 180, 125, 175, 175, 85, 30, 260, 215, 95, -40, -85, 130, 190, 190, 305, 325, 450, 465, 450, 660, 540, 675, 645, 650, 690, 610, 645, 575, 590, 485, 575, 745, 695], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 6, 6, 71, 71, 71, 71, 71, 71, 71, -21, -21, -21, -21, -21, -21, -21, -51, -51, -51, -51, -24, 27, -24, -24, -24, -24, -24, -24, -24, -36, 20, 20, 20, 8, 8, 68], "borderColor": "#f59e0b", "backgroundColor": "#f59e0b20"}, {"code": "D", "label": "DUNCAN (D)", "data": [60, 25, 25, 105, 80, 185, 145, 145, -125, -125, 81, -309, -309, -434, -319, -319, -319, -64, -164, -214, -504, -659, -464, -481, -496, -461, -481, -351, -331, -396, -371, -341, -371, -316, -369, -438, -494, -494, -434, -424, -359, -414, -414, -391, -475, -425, -425, -417, -512, -552], "regData": [60, 25, 25, 105, 80, 185, 145, 145, -125, -125, 40, -350, -350, -475, -360, -360, -305, -50, -150, -200, -490, -645, -450, -530, -545, -510, -530, -400, -380, -445, -420, -390, -420, -365, -460, -495, -595, -595, -535, -525, -460, -515, -515, -515, -515, -465, -465, -465, -560, -560], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 41, 41, 41, 41, 41, -14, -14, -14, -14, -14, -14, -14, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 91, 57, 101, 101, 101, 101, 101, 101, 101, 124, 40, 40, 40, 48, 48, 8], "borderColor": "#2563eb", "backgroundColor": "#2563eb20"}, {"code": "E", "label": "ERIC (E)", "data": [30, 205, 205, 320, 360, 395, 315, 315, 225, 225, -44, -4, -104, -69, 11, 11, -9, -114, -4, -129, -354, -249, -194, -181, -131, -56, 59, -66, -106, -166, -126, -161, -146, -336, -384, -508, -539, -734, -649, -649, -594, -524, -464, -441, -455, -525, -385, -447, -857, -897], "regData": [30, 205, 205, 320, 360, 395, 315, 315, 225, 225, 20, 60, -40, -5, 75, 75, 110, 5, 115, -10, -235, -130, -75, -160, -110, -35, 80, -45, -85, -145, -75, -110, -95, -285, -285, -435, -435, -630, -545, -545, -490, -420, -360, -360, -360, -430, -290, -360, -770, -770], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -64, -64, -64, -64, -64, -64, -119, -119, -119, -119, -119, -119, -119, -21, -21, -21, -21, -21, -21, -21, -51, -51, -51, -51, -99, -73, -104, -104, -104, -104, -104, -104, -104, -81, -95, -95, -95, -87, -87, -127], "borderColor": "#8b5cf6", "backgroundColor": "#8b5cf620"}, {"code": "F", "label": "FISHER (F)", "data": [-30, -520, -520, -775, -755, -810, -885, -950, -1010, -1070, -1009, -1164, -1219, -1244, -1219, -1319, -1489, -1449, -1449, -1579, -1274, -1239, -1214, -1321, -1221, -1351, -1151, -1106, -1096, -1081, -986, -976, -991, -1051, -1189, -1293, -1239, -1114, -1299, -1339, -1394, -1409, -1389, -1446, -1460, -1530, -1670, -1752, -1552, -1542], "regData": [-30, -520, -520, -775, -755, -810, -885, -950, -1010, -1070, -995, -1150, -1205, -1230, -1205, -1305, -1380, -1340, -1340, -1470, -1165, -1130, -1105, -1080, -980, -1110, -910, -865, -855, -840, -790, -780, -795, -855, -945, -1040, -1060, -935, -1120, -1160, -1215, -1230, -1210, -1210, -1210, -1280, -1420, -1420, -1220, -1220], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -14, -14, -14, -14, -14, -14, -109, -109, -109, -109, -109, -109, -109, -241, -241, -241, -241, -241, -241, -241, -196, -196, -196, -196, -244, -253, -179, -179, -179, -179, -179, -179, -179, -236, -250, -250, -250, -332, -332, -322], "borderColor": "#ec4899", "backgroundColor": "#ec489920"}];
-        const barLabels = ["MATT", "LEO", "CHRIS", "DUNCAN", "ERIC", "FISHER"];
-        const barValues = [1323, 905, 763, -552, -897, -1542];
-        const barRegValues = [950, 905, 695, -560, -770, -1220];
-        const barCupValues = [373, 0, 68, 8, -127, -322];
+        const allDatasets = [{"code": "M", "label": "MATT (M)", "data": [-40, 275, 275, 115, 145, 145, 405, 445, 500, 455, 451, 751, 806, 686, 721, 721, 801, 676, 696, 551, 761, 701, 676, 684, 644, 929, 854, 829, 819, 869, 739, 614, 614, 709, 811, 852, 926, 1106, 1001, 1246, 1226, 1196, 1196, 1219, 1275, 1330, 1295, 1443, 1263, 1473], "regData": [-40, 275, 275, 115, 145, 145, 405, 445, 500, 455, 420, 720, 775, 655, 690, 690, 630, 505, 525, 380, 590, 530, 505, 450, 410, 695, 620, 595, 585, 635, 490, 365, 365, 460, 535, 610, 720, 900, 795, 1040, 1020, 990, 990, 990, 990, 1045, 1010, 1080, 900, 950], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31, 171, 171, 171, 171, 171, 171, 171, 234, 234, 234, 234, 234, 234, 234, 249, 249, 249, 249, 276, 242, 206, 206, 206, 206, 206, 206, 206, 229, 285, 285, 285, 363, 363, 523], "borderColor": "#06b6d4", "backgroundColor": "#06b6d420"}, {"code": "L", "label": "LEO (L)", "data": [0, -25, -25, 95, -50, -85, 60, 20, 245, 350, 295, 450, 580, 555, 645, 745, 680, 700, 725, 1125, 1125, 1290, 1095, 1060, 1010, 865, 780, 800, 605, 605, 605, 610, 620, 595, 690, 910, 710, 720, 730, 545, 495, 485, 485, 450, 520, 540, 680, 590, 905, 905], "regData": [0, -25, -25, 95, -50, -85, 60, 20, 245, 350, 295, 450, 580, 555, 645, 745, 680, 700, 725, 1125, 1125, 1290, 1095, 1060, 1010, 865, 780, 800, 605, 605, 605, 610, 620, 595, 690, 910, 710, 720, 730, 545, 495, 485, 485, 450, 520, 540, 680, 590, 905, 905], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "borderColor": "#10b981", "backgroundColor": "#10b98120"}, {"code": "C", "label": "CHRIS (C)", "data": [-20, 40, 40, 140, 220, 170, -40, 25, 165, 165, 226, 276, 246, 506, 161, 161, 336, 251, 196, 246, 246, 156, 101, 239, 194, 74, -61, -106, 109, 169, 139, 254, 274, 399, 441, 477, 636, 516, 651, 621, 626, 666, 586, 609, 595, 610, 505, 583, 753, 913], "regData": [-20, 40, 40, 140, 220, 170, -40, 25, 165, 165, 220, 270, 240, 500, 155, 155, 265, 180, 125, 175, 175, 85, 30, 260, 215, 95, -40, -85, 130, 190, 190, 305, 325, 450, 465, 450, 660, 540, 675, 645, 650, 690, 610, 645, 575, 590, 485, 575, 745, 695], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 6, 6, 6, 6, 6, 71, 71, 71, 71, 71, 71, 71, -21, -21, -21, -21, -21, -21, -21, -51, -51, -51, -51, -24, 27, -24, -24, -24, -24, -24, -24, -24, -36, 20, 20, 20, 8, 8, 218], "borderColor": "#f59e0b", "backgroundColor": "#f59e0b20"}, {"code": "D", "label": "DUNCAN (D)", "data": [60, 25, 25, 105, 80, 185, 145, 145, -125, -125, 81, -309, -309, -434, -319, -319, -319, -64, -164, -214, -504, -659, -464, -481, -496, -461, -481, -351, -331, -396, -371, -341, -371, -316, -369, -438, -494, -494, -434, -424, -359, -414, -414, -391, -475, -425, -425, -417, -512, -652], "regData": [60, 25, 25, 105, 80, 185, 145, 145, -125, -125, 40, -350, -350, -475, -360, -360, -305, -50, -150, -200, -490, -645, -450, -530, -545, -510, -530, -400, -380, -445, -420, -390, -420, -365, -460, -495, -595, -595, -535, -525, -460, -515, -515, -515, -515, -465, -465, -465, -560, -560], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 41, 41, 41, 41, 41, 41, -14, -14, -14, -14, -14, -14, -14, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 49, 91, 57, 101, 101, 101, 101, 101, 101, 101, 124, 40, 40, 40, 48, 48, -92], "borderColor": "#2563eb", "backgroundColor": "#2563eb20"}, {"code": "E", "label": "ERIC (E)", "data": [30, 205, 205, 320, 360, 395, 315, 315, 225, 225, -44, -4, -104, -69, 11, 11, -9, -114, -4, -129, -354, -249, -194, -181, -131, -56, 59, -66, -106, -166, -126, -161, -146, -336, -384, -508, -539, -734, -649, -649, -594, -524, -464, -441, -455, -525, -385, -447, -857, -997], "regData": [30, 205, 205, 320, 360, 395, 315, 315, 225, 225, 20, 60, -40, -5, 75, 75, 110, 5, 115, -10, -235, -130, -75, -160, -110, -35, 80, -45, -85, -145, -75, -110, -95, -285, -285, -435, -435, -630, -545, -545, -490, -420, -360, -360, -360, -430, -290, -360, -770, -770], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -64, -64, -64, -64, -64, -64, -119, -119, -119, -119, -119, -119, -119, -21, -21, -21, -21, -21, -21, -21, -51, -51, -51, -51, -99, -73, -104, -104, -104, -104, -104, -104, -104, -81, -95, -95, -95, -87, -87, -227], "borderColor": "#8b5cf6", "backgroundColor": "#8b5cf620"}, {"code": "F", "label": "FISHER (F)", "data": [-30, -520, -520, -775, -755, -810, -885, -950, -1010, -1070, -1009, -1164, -1219, -1244, -1219, -1319, -1489, -1449, -1449, -1579, -1274, -1239, -1214, -1321, -1221, -1351, -1151, -1106, -1096, -1081, -986, -976, -991, -1051, -1189, -1293, -1239, -1114, -1299, -1339, -1394, -1409, -1389, -1446, -1460, -1530, -1670, -1752, -1552, -1642], "regData": [-30, -520, -520, -775, -755, -810, -885, -950, -1010, -1070, -995, -1150, -1205, -1230, -1205, -1305, -1380, -1340, -1340, -1470, -1165, -1130, -1105, -1080, -980, -1110, -910, -865, -855, -840, -790, -780, -795, -855, -945, -1040, -1060, -935, -1120, -1160, -1215, -1230, -1210, -1210, -1210, -1280, -1420, -1420, -1220, -1220], "cupData": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -14, -14, -14, -14, -14, -14, -109, -109, -109, -109, -109, -109, -109, -241, -241, -241, -241, -241, -241, -241, -196, -196, -196, -196, -244, -253, -179, -179, -179, -179, -179, -179, -179, -236, -250, -250, -250, -332, -332, -422], "borderColor": "#ec4899", "backgroundColor": "#ec489920"}];
+        const barLabels = ["MATT", "CHRIS", "LEO", "DUNCAN", "ERIC", "FISHER"];
+        const barValues = [1473, 913, 905, -652, -997, -1642];
+        const barRegValues = [950, 695, 905, -560, -770, -1220];
+        const barCupValues = [523, 218, 0, -92, -227, -422];
         const barColors = ["#2563eb", "#2563eb", "#2563eb", "#f43f5e", "#f43f5e", "#f43f5e"];
         const donutLabels = ["MATT", "LEO", "CHRIS", "DUNCAN", "ERIC", "FISHER"];
         const donutValues = [62, 67, 63, 54, 56, 52];
@@ -12952,7 +12954,5 @@
             start();
         })();
     </script>
-    <div id="sky-drop-layer" aria-hidden="true"></div>
-    <button id="sky-toggle-btn" type="button" title="切換籃球與小金盃飄落動畫">🏀🏆 飄落特效：開</button>
 </body>
 </html>
