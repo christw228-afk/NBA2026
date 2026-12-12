@@ -867,7 +867,7 @@
             <header class="topbar">
                 <div class="topbar-title">
                     <h1>Analytics · NBA 2026-27 分隊獎金與數據分析</h1>
-                    <p>統計期間：2026-10-21（開季）至 2026-12-12 ｜ 最後更新：2026-12-12 12:40:25</p>
+                    <p>統計期間：2026-10-21（開季）至 2026-12-12 ｜ 最後更新：2026-12-12 14:00:08</p>
                 </div>
                 <div class="topbar-actions">
                     <div class="search-box">
@@ -12896,31 +12896,65 @@
             if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
 
-        // 天空飄下籃球與小金盃動畫
+        // 天空飄下多樣化籃球與小金盃動畫（精簡數量）
         (function initSkyDrop() {
             const layer = document.getElementById('sky-drop-layer');
             const btn = document.getElementById('sky-toggle-btn');
             if (!layer || !btn) return;
-            const icons = ['🏀', '🏆', '🏀', '🏆', '🏀'];
+            const ballThemes = [
+                { c1: '#fb923c', c2: '#c2410c', seam: '#271206', star: false }, // 經典橘
+                { c1: '#4ade80', c2: '#15803d', seam: '#fef08a', star: true  }, // 塞爾提克綠金
+                { c1: '#fde047', c2: '#ca8a04', seam: '#78350f', star: true  }, // 冠軍純金
+                { c1: '#a855f7', c2: '#581c87', seam: '#fde047', star: false }, // 紫金配色
+                { c1: '#f87171', c2: '#991b1b', seam: '#0f172a', star: false }, // 紅黑戰神
+                { c1: '#38bdf8', c2: '#1d4ed8', seam: '#f8fafc', star: false }, // 藍白海洋
+                { c1: '#f472b6', c2: '#0891b2', seam: '#fdf2f8', star: true  }, // 霓虹街頭
+            ];
             let enabled = true;
             let timer = null;
 
+            function makeBallHtml(sizePx) {
+                const t = ballThemes[Math.floor(Math.random() * ballThemes.length)];
+                const uid = 'b' + Math.random().toString(36).slice(2, 8);
+                const starMark = t.star
+                    ? `<circle cx="16" cy="16" r="3.2" fill="${t.seam}" opacity="0.28"/>`
+                    : '';
+                return `<svg width="${sizePx}" height="${sizePx}" viewBox="0 0 32 32" style="display:block">
+                    <defs>
+                        <radialGradient id="${uid}" cx="35%" cy="30%" r="70%">
+                            <stop offset="0%" stop-color="${t.c1}"/>
+                            <stop offset="100%" stop-color="${t.c2}"/>
+                        </radialGradient>
+                    </defs>
+                    <circle cx="16" cy="16" r="14.5" fill="url(#${uid})" stroke="${t.seam}" stroke-width="1.4"/>
+                    <path d="M2 16 H30 M16 1.5 V30.5" stroke="${t.seam}" stroke-width="1.35" fill="none"/>
+                    <path d="M6.2 5.2 C12.5 11.5, 12.5 20.5, 6.2 26.8" stroke="${t.seam}" stroke-width="1.35" fill="none"/>
+                    <path d="M25.8 5.2 C19.5 11.5, 19.5 20.5, 25.8 26.8" stroke="${t.seam}" stroke-width="1.35" fill="none"/>
+                    ${starMark}
+                    <ellipse cx="11" cy="9.5" rx="4.2" ry="2.2" transform="rotate(-25 11 9.5)" fill="#ffffff" opacity="0.28"/>
+                </svg>`;
+            }
+
             function spawnDrop() {
                 if (!enabled || document.hidden) return;
-                if (layer.childElementCount >= 24) return;
+                if (layer.childElementCount >= 12) return;
                 const el = document.createElement('span');
                 el.className = 'sky-drop-item';
-                el.textContent = icons[Math.floor(Math.random() * icons.length)];
+                const sizePx = Math.floor(Math.random() * 14 + 20); // 20px ~ 33px
+                if (Math.random() < 0.65) {
+                    el.innerHTML = makeBallHtml(sizePx);
+                } else {
+                    el.textContent = '🏆';
+                    el.style.fontSize = sizePx + 'px';
+                }
                 const leftVw = (Math.random() * 96 + 2).toFixed(2);
-                const sizePx = Math.floor(Math.random() * 14 + 18); // 18px ~ 31px
-                const durSec = (Math.random() * 4.5 + 5.5).toFixed(2); // 5.5s ~ 10s
+                const durSec = (Math.random() * 4.5 + 6.0).toFixed(2); // 6s ~ 10.5s
                 const swayPx = Math.floor((Math.random() - 0.5) * 70);
                 const rotMid = Math.floor((Math.random() - 0.5) * 260);
                 const rotEnd = rotMid + Math.floor((Math.random() - 0.5) * 260);
-                const maxOp = (Math.random() * 0.25 + 0.65).toFixed(2);
+                const maxOp = (Math.random() * 0.25 + 0.68).toFixed(2);
 
                 el.style.left = leftVw + 'vw';
-                el.style.fontSize = sizePx + 'px';
                 el.style.setProperty('--dur', durSec + 's');
                 el.style.setProperty('--sway', swayPx + 'px');
                 el.style.setProperty('--rot-mid', rotMid + 'deg');
@@ -12932,10 +12966,10 @@
             }
 
             function start() {
-                for (let i = 0; i < 10; i++) {
-                    setTimeout(spawnDrop, i * 280);
+                for (let i = 0; i < 5; i++) {
+                    setTimeout(spawnDrop, i * 450);
                 }
-                timer = setInterval(spawnDrop, 700);
+                timer = setInterval(spawnDrop, 1400);
             }
 
             btn.addEventListener('click', () => {
