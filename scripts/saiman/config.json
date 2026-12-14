@@ -1,0 +1,1286 @@
+{
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+  "enable_github_upload": false,
+  "github_token": "",
+  "github_owner": "christw228-afk",
+  "github_repo": "NBA2026",
+  "github_subdir": "Saiman",
+  "public_web_url": "https://christw228-afk.github.io/NBA2026/Saiman/",
+  "bet_per_point": 10,
+  "season_start_tw_date": "2026-10-21",
+  "db_path": "nba2026.db",
+  "players": {
+    "Z": "志旭",
+    "F": "Fat",
+    "S": "Saiman",
+    "M": "茂哥",
+    "6": "Sixers"
+  },
+  "teams": [
+    {
+      "id": 1,
+      "conference": "東區",
+      "name_zh": "塞爾提克",
+      "name_en": "Celtics",
+      "abbr": "BOS",
+      "owner": "S",
+      "round": 2
+    },
+    {
+      "id": 2,
+      "conference": "東區",
+      "name_zh": "籃網",
+      "name_en": "Nets",
+      "abbr": "BKN",
+      "owner": "M",
+      "round": 6
+    },
+    {
+      "id": 3,
+      "conference": "東區",
+      "name_zh": "尼克",
+      "name_en": "Knicks",
+      "abbr": "NY",
+      "owner": "S",
+      "round": 1
+    },
+    {
+      "id": 4,
+      "conference": "東區",
+      "name_zh": "76人",
+      "name_en": "76ers",
+      "abbr": "PHI",
+      "owner": "6",
+      "round": 2
+    },
+    {
+      "id": 5,
+      "conference": "東區",
+      "name_zh": "暴龍",
+      "name_en": "Raptors",
+      "abbr": "TOR",
+      "owner": "M",
+      "round": 3
+    },
+    {
+      "id": 6,
+      "conference": "東區",
+      "name_zh": "公牛",
+      "name_en": "Bulls",
+      "abbr": "CHI",
+      "owner": "M",
+      "round": 5
+    },
+    {
+      "id": 7,
+      "conference": "東區",
+      "name_zh": "騎士",
+      "name_en": "Cavaliers",
+      "abbr": "CLE",
+      "owner": "M",
+      "round": 1
+    },
+    {
+      "id": 8,
+      "conference": "東區",
+      "name_zh": "活塞",
+      "name_en": "Pistons",
+      "abbr": "DET",
+      "owner": "Z",
+      "round": 2
+    },
+    {
+      "id": 9,
+      "conference": "東區",
+      "name_zh": "溜馬",
+      "name_en": "Pacers",
+      "abbr": "IND",
+      "owner": "Z",
+      "round": 3
+    },
+    {
+      "id": 10,
+      "conference": "東區",
+      "name_zh": "公鹿",
+      "name_en": "Bucks",
+      "abbr": "MIL",
+      "owner": "6",
+      "round": 5
+    },
+    {
+      "id": 11,
+      "conference": "東區",
+      "name_zh": "老鷹",
+      "name_en": "Hawks",
+      "abbr": "ATL",
+      "owner": "F",
+      "round": 3
+    },
+    {
+      "id": 12,
+      "conference": "東區",
+      "name_zh": "黃蜂",
+      "name_en": "Hornets",
+      "abbr": "CHA",
+      "owner": "S",
+      "round": 5
+    },
+    {
+      "id": 13,
+      "conference": "東區",
+      "name_zh": "熱火",
+      "name_en": "Heat",
+      "abbr": "MIA",
+      "owner": "S",
+      "round": 3
+    },
+    {
+      "id": 14,
+      "conference": "東區",
+      "name_zh": "魔術",
+      "name_en": "Magic",
+      "abbr": "ORL",
+      "owner": "Z",
+      "round": 4
+    },
+    {
+      "id": 15,
+      "conference": "東區",
+      "name_zh": "巫師",
+      "name_en": "Wizards",
+      "abbr": "WSH",
+      "owner": "M",
+      "round": 4
+    },
+    {
+      "id": 16,
+      "conference": "西區",
+      "name_zh": "金塊",
+      "name_en": "Nuggets",
+      "abbr": "DEN",
+      "owner": "6",
+      "round": 1
+    },
+    {
+      "id": 17,
+      "conference": "西區",
+      "name_zh": "灰狼",
+      "name_en": "Timberwolves",
+      "abbr": "MIN",
+      "owner": "F",
+      "round": 2
+    },
+    {
+      "id": 18,
+      "conference": "西區",
+      "name_zh": "雷霆",
+      "name_en": "Thunder",
+      "abbr": "OKC",
+      "owner": "Z",
+      "round": 1
+    },
+    {
+      "id": 19,
+      "conference": "西區",
+      "name_zh": "拓荒者",
+      "name_en": "Trail Blazers",
+      "abbr": "POR",
+      "owner": "F",
+      "round": 4
+    },
+    {
+      "id": 20,
+      "conference": "西區",
+      "name_zh": "爵士",
+      "name_en": "Jazz",
+      "abbr": "UTAH",
+      "owner": "F",
+      "round": 5
+    },
+    {
+      "id": 21,
+      "conference": "西區",
+      "name_zh": "勇士",
+      "name_en": "Warriors",
+      "abbr": "GS",
+      "owner": "6",
+      "round": 4
+    },
+    {
+      "id": 22,
+      "conference": "西區",
+      "name_zh": "快艇",
+      "name_en": "Clippers",
+      "abbr": "LAC",
+      "owner": "Z",
+      "round": 6
+    },
+    {
+      "id": 23,
+      "conference": "西區",
+      "name_zh": "湖人",
+      "name_en": "Lakers",
+      "abbr": "LAL",
+      "owner": "6",
+      "round": 3
+    },
+    {
+      "id": 24,
+      "conference": "西區",
+      "name_zh": "太陽",
+      "name_en": "Suns",
+      "abbr": "PHX",
+      "owner": "S",
+      "round": 4
+    },
+    {
+      "id": 25,
+      "conference": "西區",
+      "name_zh": "國王",
+      "name_en": "Kings",
+      "abbr": "SAC",
+      "owner": "F",
+      "round": 6
+    },
+    {
+      "id": 26,
+      "conference": "西區",
+      "name_zh": "獨行俠",
+      "name_en": "Mavericks",
+      "abbr": "DAL",
+      "owner": "Z",
+      "round": 5
+    },
+    {
+      "id": 27,
+      "conference": "西區",
+      "name_zh": "火箭",
+      "name_en": "Rockets",
+      "abbr": "HOU",
+      "owner": "M",
+      "round": 2
+    },
+    {
+      "id": 28,
+      "conference": "西區",
+      "name_zh": "灰熊",
+      "name_en": "Grizzlies",
+      "abbr": "MEM",
+      "owner": "6",
+      "round": 6
+    },
+    {
+      "id": 29,
+      "conference": "西區",
+      "name_zh": "鵜鶘",
+      "name_en": "Pelicans",
+      "abbr": "NO",
+      "owner": "S",
+      "round": 6
+    },
+    {
+      "id": 30,
+      "conference": "西區",
+      "name_zh": "馬刺",
+      "name_en": "Spurs",
+      "abbr": "SA",
+      "owner": "F",
+      "round": 1
+    }
+  ],
+  "side_bets": [
+    {
+      "id": 1,
+      "team1": "76ers",
+      "team2": "Celtics",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 2,
+      "team1": "76ers",
+      "team2": "Celtics",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 3,
+      "team1": "76ers",
+      "team2": "Celtics",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 4,
+      "team1": "76ers",
+      "team2": "Cavaliers",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 5,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 6,
+      "team1": "76ers",
+      "team2": "Cavaliers",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 7,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 8,
+      "team1": "76ers",
+      "team2": "Cavaliers",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 9,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 10,
+      "team1": "76ers",
+      "team2": "Cavaliers",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 11,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 12,
+      "team1": "Thunder",
+      "team2": "Cavaliers",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 13,
+      "team1": "Pistons",
+      "team2": "Rockets",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 14,
+      "team1": "Thunder",
+      "team2": "Nuggets",
+      "player1": "志旭",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 15,
+      "team1": "Pistons",
+      "team2": "76ers",
+      "player1": "志旭",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 16,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 17,
+      "team1": "Pistons",
+      "team2": "Timberwolves",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 18,
+      "team1": "Warriors",
+      "team2": "Jazz",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 19,
+      "team1": "Pacers",
+      "team2": "Hawks",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 20,
+      "team1": "Magic",
+      "team2": "Trail Blazers",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 21,
+      "team1": "Pacers",
+      "team2": "Hawks",
+      "player1": "志旭",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 22,
+      "team1": "Magic",
+      "team2": "Trail Blazers",
+      "player1": "志旭",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 23,
+      "team1": "Raptors",
+      "team2": "Hawks",
+      "player1": "茂哥",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 24,
+      "team1": "Wizards",
+      "team2": "Trail Blazers",
+      "player1": "茂哥",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 25,
+      "team1": "Raptors",
+      "team2": "Hawks",
+      "player1": "茂哥",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 26,
+      "team1": "Wizards",
+      "team2": "Trail Blazers",
+      "player1": "茂哥",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 27,
+      "team1": "Raptors",
+      "team2": "Pacers",
+      "player1": "茂哥",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 28,
+      "team1": "Wizards",
+      "team2": "Magic",
+      "player1": "茂哥",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 29,
+      "team1": "Raptors",
+      "team2": "Lakers",
+      "player1": "茂哥",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 30,
+      "team1": "Wizards",
+      "team2": "Warriors",
+      "player1": "茂哥",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 31,
+      "team1": "Raptors",
+      "team2": "Heat",
+      "player1": "茂哥",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 32,
+      "team1": "Raptors",
+      "team2": "Heat",
+      "player1": "Fat",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 33,
+      "team1": "Heat",
+      "team2": "Hawks",
+      "player1": "茂哥",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 34,
+      "team1": "Magic",
+      "team2": "Trail Blazers",
+      "player1": "茂哥",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 35,
+      "team1": "Heat",
+      "team2": "Hawks",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 36,
+      "team1": "Magic",
+      "team2": "Trail Blazers",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 37,
+      "team1": "Heat",
+      "team2": "Hawks",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 38,
+      "team1": "Magic",
+      "team2": "Trail Blazers",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 39,
+      "team1": "Heat",
+      "team2": "Lakers",
+      "player1": "Saiman",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 40,
+      "team1": "Magic",
+      "team2": "Hawks",
+      "player1": "Saiman",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 41,
+      "team1": "Lakers",
+      "team2": "Raptors",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 42,
+      "team1": "76ers",
+      "team2": "Rockets",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 43,
+      "team1": "Jazz",
+      "team2": "Mavericks",
+      "player1": "Fat",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 44,
+      "team1": "Jazz",
+      "team2": "Mavericks",
+      "player1": "Fat",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 45,
+      "team1": "Jazz",
+      "team2": "Mavericks",
+      "player1": "Fat",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 46,
+      "team1": "Jazz",
+      "team2": "Mavericks",
+      "player1": "茂哥",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 47,
+      "team1": "Jazz",
+      "team2": "Mavericks",
+      "player1": "茂哥",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 48,
+      "team1": "Jazz",
+      "team2": "Mavericks",
+      "player1": "茂哥",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 49,
+      "team1": "Nuggets",
+      "team2": "Celtics",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 50,
+      "team1": "Lakers",
+      "team2": "Heat",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 51,
+      "team1": "Warriors",
+      "team2": "Suns",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 52,
+      "team1": "Lakers",
+      "team2": "Pacers",
+      "player1": "Sixers",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 53,
+      "team1": "Warriors",
+      "team2": "Magic",
+      "player1": "Sixers",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 54,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Sixers",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 55,
+      "team1": "Hawks",
+      "team2": "Pacers",
+      "player1": "Sixers",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 56,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 57,
+      "team1": "Clippers",
+      "team2": "Kings",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 58,
+      "team1": "Pelicans",
+      "team2": "Kings",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 59,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Sixers",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 60,
+      "team1": "Warriors",
+      "team2": "Magic",
+      "player1": "Sixers",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 61,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 62,
+      "team1": "Warriors",
+      "team2": "Magic",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 63,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 64,
+      "team1": "Warriors",
+      "team2": "Magic",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 65,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 66,
+      "team1": "Warriors",
+      "team2": "Magic",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 67,
+      "team1": "Mavericks",
+      "team2": "Bulls",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 68,
+      "team1": "Mavericks",
+      "team2": "Bulls",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 69,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 70,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 71,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 72,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 73,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 74,
+      "team1": "Nuggets",
+      "team2": "Rockets",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 75,
+      "team1": "76ers",
+      "team2": "Timberwolves",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 76,
+      "team1": "76ers",
+      "team2": "Timberwolves",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 77,
+      "team1": "Nuggets",
+      "team2": "Timberwolves",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 78,
+      "team1": "Nuggets",
+      "team2": "Celtics",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 79,
+      "team1": "Nuggets",
+      "team2": "Celtics",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 80,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 81,
+      "team1": "76ers",
+      "team2": "Pistons",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 82,
+      "team1": "Hornets",
+      "team2": "Jazz",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 83,
+      "team1": "Raptors",
+      "team2": "Pistons",
+      "player1": "茂哥",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 84,
+      "team1": "Raptors",
+      "team2": "Pistons",
+      "player1": "茂哥",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 85,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 86,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "志旭",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 87,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 88,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 89,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "Sixers",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 90,
+      "team1": "Thunder",
+      "team2": "Spurs",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 91,
+      "team1": "Nuggets",
+      "team2": "Spurs",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 92,
+      "team1": "76ers",
+      "team2": "Trail Blazers",
+      "player1": "Sixers",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 93,
+      "team1": "Nuggets",
+      "team2": "Thunder",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 94,
+      "team1": "76ers",
+      "team2": "Trail Blazers",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 95,
+      "team1": "Celtics",
+      "team2": "Cavaliers",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 96,
+      "team1": "Pistons",
+      "team2": "Raptors",
+      "player1": "Sixers",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 97,
+      "team1": "Celtics",
+      "team2": "Cavaliers",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 98,
+      "team1": "Pistons",
+      "team2": "Raptors",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 99,
+      "team1": "Celtics",
+      "team2": "Cavaliers",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 100,
+      "team1": "Pistons",
+      "team2": "Raptors",
+      "player1": "志旭",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 101,
+      "team1": "Magic",
+      "team2": "Hawks",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 102,
+      "team1": "Knicks",
+      "team2": "Cavaliers",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 103,
+      "team1": "Celtics",
+      "team2": "Rockets",
+      "player1": "Saiman",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 104,
+      "team1": "Clippers",
+      "team2": "Grizzlies",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 105,
+      "team1": "Clippers",
+      "team2": "Grizzlies",
+      "player1": "志旭",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 106,
+      "team1": "Clippers",
+      "team2": "Grizzlies",
+      "player1": "志旭",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 107,
+      "team1": "Nets",
+      "team2": "Bucks",
+      "player1": "Saiman",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 108,
+      "team1": "Nets",
+      "team2": "Bucks",
+      "player1": "茂哥",
+      "player2": "Sixers",
+      "note": ""
+    },
+    {
+      "id": 109,
+      "team1": "Kings",
+      "team2": "Clippers",
+      "player1": "Saiman",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 110,
+      "team1": "Magic",
+      "team2": "Raptors",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 111,
+      "team1": "Magic",
+      "team2": "Raptors",
+      "player1": "Saiman",
+      "player2": "茂哥",
+      "note": ""
+    },
+    {
+      "id": 112,
+      "team1": "Heat",
+      "team2": "Hawks",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 113,
+      "team1": "Suns",
+      "team2": "Trail Blazers",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 114,
+      "team1": "Heat",
+      "team2": "Hawks",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 115,
+      "team1": "Suns",
+      "team2": "Trail Blazers",
+      "player1": "志旭",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 116,
+      "team1": "Wizards",
+      "team2": "Jazz",
+      "player1": "茂哥",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 117,
+      "team1": "Wizards",
+      "team2": "Jazz",
+      "player1": "Saiman",
+      "player2": "Fat",
+      "note": ""
+    },
+    {
+      "id": 118,
+      "team1": "Wizards",
+      "team2": "Mavericks",
+      "player1": "茂哥",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 119,
+      "team1": "Wizards",
+      "team2": "Mavericks",
+      "player1": "茂哥",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 120,
+      "team1": "Wizards",
+      "team2": "Mavericks",
+      "player1": "Fat",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 121,
+      "team1": "Wizards",
+      "team2": "Mavericks",
+      "player1": "Fat",
+      "player2": "Saiman",
+      "note": ""
+    },
+    {
+      "id": 122,
+      "team1": "Raptors",
+      "team2": "Pacers",
+      "player1": "Fat",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 123,
+      "team1": "Raptors",
+      "team2": "Pacers",
+      "player1": "茂哥",
+      "player2": "志旭",
+      "note": ""
+    },
+    {
+      "id": 124,
+      "team1": "Hawks",
+      "team2": "Pacers",
+      "player1": "Fat",
+      "player2": "志旭",
+      "note": ""
+    }
+  ]
+}
