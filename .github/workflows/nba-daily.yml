@@ -1,0 +1,60 @@
+name: NBA daily reports
+
+on:
+  schedule:
+    # GitHub cron is UTC. 04:00 UTC = 12:00 Asia/Taipei, 06:30 UTC = 14:30 Asia/Taipei.
+    - cron: "0 4 * * *"
+    - cron: "30 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nba-daily-reports
+  cancel-in-progress: false
+
+jobs:
+  update-reports:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Taipei
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run original NBA tracker
+        working-directory: scripts/original
+        run: python nba_tracker.py --no-telegram --no-telegraph --no-github
+
+      - name: Run Saiman NBA tracker
+        working-directory: scripts/saiman
+        run: python nba_tracker.py --no-telegram --no-telegraph --no-github
+
+      - name: Copy reports to Pages locations
+        run: |
+          cp scripts/original/report.html index.html
+          cp scripts/original/report.html report.html
+          mkdir -p Saiman
+          cp scripts/saiman/report.html Saiman/index.html
+          cp scripts/saiman/report.html Saiman/report.html
+
+      - name: Commit and push updated reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html report.html Saiman/index.html Saiman/report.html
+          if git diff --cached --quiet; then
+            echo "No report changes to commit."
+            exit 0
+          fi
+          git commit -m "Auto update NBA 2026-27 reports ($(date '+%Y-%m-%d %H:%M') Asia/Taipei)"
+          git push
